@@ -1,0 +1,12 @@
+.aider*
+.env
+node_modules/
+.vscode
+.fossil-settings
+vendor/
+tmp/
+*~
+venv/
+package-lock.json
+package.json
+Gemfile.lock

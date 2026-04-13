@@ -1,0 +1,14 @@
+services:
+  seven:
+    build: .
+    network_mode: host
+    environment:
+      - PORT=4545
+      - DB_HOST=127.0.0.1
+      - DB_PORT=${DB_PORT:-3306}
+      - DB_NAME=${DB_NAME}
+      - DB_USER=${DB_USER}
+      - DB_PASSWORD=${DB_PASSWORD}
+    volumes:
+      - ./tmp:/app/tmp
+    restart: unless-stopped

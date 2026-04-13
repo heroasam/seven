@@ -1,0 +1,11 @@
+vendor/
+venv/
+node_modules/
+tmp/
+.env
+.git
+.fossil*
+.fslckout
+.vscode/
+.ruby-lsp/
+*.log
