@@ -10,3 +10,4 @@ venv/
 package-lock.json
 package.json
 Gemfile.lock
+seven/node_modules/
